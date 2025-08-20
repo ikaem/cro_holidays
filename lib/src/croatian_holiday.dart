@@ -1,1 +1,1 @@
-enum CroatianHoliday { victoryAndHomelandThanksgivingDay, christmas }
+enum CroatianHoliday { victoryAndHomelandThanksgivingDay, christmas, mayDay }

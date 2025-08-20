@@ -25,6 +25,11 @@ extension CroHolidaysDateTimeExtension on DateTime {
       return CroatianHoliday.christmas;
     }
 
+    final isMayDay = month == 5 && day == 1;
+    if (isMayDay) {
+      return CroatianHoliday.mayDay;
+    }
+
     return null;
   }
 }
