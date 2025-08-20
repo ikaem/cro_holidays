@@ -17,6 +17,12 @@ jobs:
       - name: Set up Dart
         uses: dart-lang/setup-dart@v1
 
+      - name: Install Flutter
+        uses: subosito/flutter-action@62f096cacda5168a3bd7b95793373be14fa4fbaf
+        with:
+          flutter-version: "3.35.1"
+          channel: "stable"
+
       - name: Install dependencies
         run: dart pub get
 
